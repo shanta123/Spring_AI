@@ -1,0 +1,5 @@
+# Created at 2026-03-03T17:52:48.091
+Boot Manifest-JAR contains absolute paths in classpath 'D:\LearnJava\AI_Project_StockPhotoGenerator_SPRING_AI\SpringAIDemo_Main\SpringAiDemo\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
