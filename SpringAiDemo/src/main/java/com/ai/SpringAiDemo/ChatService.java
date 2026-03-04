@@ -21,7 +21,7 @@ public class ChatService {
     public String getResponseOptions(String prompt){
         ChatResponse response = chatModel.call(new Prompt(prompt,
                 OpenAiChatOptions.builder()
-                        .withModel("gpt-40")
+                        .withModel("gpt-4o")
                         .withTemperature(0.4F)
                         .build()
         ));
